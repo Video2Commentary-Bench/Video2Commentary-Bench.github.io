@@ -1,0 +1,2946 @@
+[
+  {
+    "start": "00:00:12,000",
+    "end": "00:00:21,440",
+    "text": "The final match at the games of the 33rd Olympiad. Kunlavut Vitidsarn and Viktor Axelsen could potentially produce a phenomenal final.",
+    "bbox": [
+      {
+        "frame": 316,
+        "enabled": false,
+        "rotation": 0,
+        "x": 13.31168831168828,
+        "y": 66.93121693121694,
+        "width": 69.8051948051946,
+        "height": 28.28282828282814,
+        "time": 12.64,
+        "labels": "Visual-Only",
+        "description": "The final match at the games of the 33rd Olympiad. Kunlavut Vitidsarn and Viktor Axelsen could potentially produce a phenomenal final."
+      }
+    ]
+  },
+  {
+    "start": "00:00:21,560",
+    "end": "00:00:36,640",
+    "text": "There isn't much Axelsen hasn't done in his stellar career. but a win today would make him only the second man to retain an Olympic men's singles title, emulating the feat of the legendary Chinese Lin Dan, who won in 2008 and 2012.",
+    "bbox": [
+      {
+        "frame": 316,
+        "enabled": false,
+        "rotation": 0,
+        "x": 21.320346320346285,
+        "y": 90.40404040404027,
+        "width": 58.76623376623363,
+        "height": 4.810004810004818,
+        "time": 12.64,
+        "labels": "Knowledge-Only",
+        "description": "There isn't much Axelsen hasn't done in his stellar career. but a win today would make him only the second man to retain an Olympic men's singles title, emulating the feat of the legendary Chinese Lin Dan, who won in 2008 and 2012."
+      }
+    ]
+  },
+  {
+    "start": "00:00:37,000",
+    "end": "00:00:47,799",
+    "text": "That said, Vitidsarn has been a revelation here over the last 10 days, taking down Kenta Nishimoto, top seed Shi Yuqi, and then the dangerous Lee Zii Jia in the semis.",
+    "bbox": [
+      {
+        "frame": 947,
+        "enabled": false,
+        "rotation": 0,
+        "x": 36.14718614718602,
+        "y": 17.291967291967133,
+        "width": 57.142857142856606,
+        "height": 82.70803270803205,
+        "time": 37.88,
+        "labels": "Visual-Only",
+        "description": "That said, Vitidsarn has been a revelation here over the last 10 days, taking down Kenta Nishimoto, top seed Shi Yuqi, and then the dangerous Lee Zii Jia in the semis."
+      }
+    ]
+  },
+  {
+    "start": "00:00:50,400",
+    "end": "00:00:56,000",
+    "text": "And it's the Thai Center stage first. and here comes the defending champion.",
+    "bbox": [
+      {
+        "frame": 1268,
+        "enabled": false,
+        "rotation": 0,
+        "x": 24.134199134199108,
+        "y": 9.595959595959508,
+        "width": 51.94805194805166,
+        "height": 90.40404040404003,
+        "time": 50.72,
+        "labels": "Visual-Only",
+        "description": "And it's the Thai Center stage first."
+      },
+      {
+        "frame": 1368,
+        "enabled": false,
+        "rotation": 0,
+        "x": 29.54545454545448,
+        "y": 23.25637325637321,
+        "width": 24.675324675324585,
+        "height": 73.11207311207298,
+        "time": 54.72,
+        "labels": "Visual-Only",
+        "description": "and here comes the defending champion."
+      }
+    ]
+  },
+  {
+    "start": "00:00:56,500",
+    "end": "00:01:02,280",
+    "text": "My name's Trevor Harris, alongside former world number one and Olympian, Gill Clark. What a matching prospects here, Gill."
+  },
+  {
+    "start": "00:01:02,400",
+    "end": "00:01:14,539",
+    "text": "We could surely not have set this up any better. No, not at all. I mean, what a headline! You've got the reigning Olympic champion against the reigning world champion. You can't get any better than that.",
+    "bbox": [
+      {
+        "frame": 1728,
+        "enabled": false,
+        "rotation": 0,
+        "x": 35.4978354978355,
+        "y": 19.985569985569814,
+        "width": 19.913419913419737,
+        "height": 73.68927368927338,
+        "time": 69.12,
+        "labels": "Both",
+        "description": "We could surely not have set this up any better. No, not at all. I mean, what a headline! You've got <the reigning Olympic champion> against the reigning world champion. You can't get any better than that."
+      },
+      {
+        "frame": 1867,
+        "enabled": false,
+        "rotation": 0,
+        "x": 36.68831168831149,
+        "y": 15.94516594516588,
+        "width": 22.83549783549769,
+        "height": 84.05483405483362,
+        "time": 74.68,
+        "labels": "Both",
+        "description": "We could surely not have set this up any better. No, not at all. I mean, what a headline! You've got the reigning Olympic champion against <the reigning world champion>. You can't get any better than that."
+      }
+    ]
+  },
+  {
+    "start": "00:01:15,500",
+    "end": "00:01:21,359",
+    "text": "And not only the world champion, but he's been absolutely imperious in the last 10 days, Vitidsarn.",
+    "bbox": [
+      {
+        "frame": 1906,
+        "enabled": false,
+        "rotation": 0,
+        "x": 36.36363636363634,
+        "y": 7.479557479557395,
+        "width": 28.463203463203307,
+        "height": 92.52044252044197,
+        "time": 76.24,
+        "labels": "Visual-Only",
+        "description": "And not only the world champion, but he's been absolutely imperious in the last 10 days, Vitidsarn."
+      }
+    ]
+  },
+  {
+    "start": "00:01:25,040",
+    "end": "00:01:42,219",
+    "text": "The other thing worth mentioning: although he trails Axelsen 6-1 on the head-to-head, he won the last meeting. was 18 months ago. it's in the India Open final. It went to 3 games. Axelsen's won the other 6 in straight games.",
+    "bbox": [
+      {
+        "frame": 2137,
+        "enabled": false,
+        "rotation": 0,
+        "x": 24.783549783549727,
+        "y": 14.021164021163923,
+        "width": 19.155844155844,
+        "height": 85.97883597883549,
+        "time": 85.48,
+        "labels": "Knowledge-Only",
+        "description": "The other thing worth mentioning: although <he> trails Axelsen 6-1 on the head-to-head, <he> won the last meeting. was 18 months ago. it's in the India Open final. It went to 3 games. Axelsen's won the other 6 in straight games."
+      },
+      {
+        "frame": 2137,
+        "enabled": false,
+        "rotation": 0,
+        "x": 56.16883116883113,
+        "y": 21.33237133237133,
+        "width": 8.116883116883105,
+        "height": 30.591630591630597,
+        "time": 85.48,
+        "labels": "Knowledge-Only",
+        "description": "The other thing worth mentioning: although he trails <Axelsen> 6-1 on the head-to-head, he won the last meeting. was 18 months ago. it's in the India Open final. It went to 3 games. <Axelsen>'s won the other 6 in straight games."
+      }
+    ]
+  },
+  {
+    "start": "00:01:58,700",
+    "end": "00:02:07,780",
+    "text": "So Vitidsarn won the toss of the coin and has chosen to start the far end of the court, the faster end, the more difficult end for singles players.",
+    "bbox": [
+      {
+        "frame": 2771,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.748917748917734,
+        "y": 24.98797498797495,
+        "width": 13.852813852813833,
+        "height": 70.03367003366992,
+        "time": 110.84,
+        "labels": "Visual-Only",
+        "description": "So Vitidsarn won the toss of the coin"
+      },
+      {
+        "frame": 3201,
+        "enabled": false,
+        "rotation": 0,
+        "x": 45.12987012987013,
+        "y": 46.72919672919672,
+        "width": 4.437229437229432,
+        "height": 16.931216931216934,
+        "time": 128.04,
+        "labels": "Visual-Only",
+        "description": "and has chosen to start the far end of the court, the faster end, the more difficult end for singles players."
+      }
+    ]
+  },
+  {
+    "start": "00:02:16,380",
+    "end": "00:02:27,439",
+    "text": "Well, this could be a phenomenal finale to 10 days of terrific badminton at the games of the 33rd Olympiad."
+  },
+  {
+    "start": "00:02:29,439",
+    "end": "00:02:33,199",
+    "text": "I think it might be a little closer than many experts believe."
+  },
+  {
+    "start": "00:02:34,600",
+    "end": "00:02:55,200",
+    "text": "23 years of age, Vitidsarn. As Gill said, he's the current world champion, First Thai to achieve the feat. He was a three-time junior world champion as well. Said he was inspired, really, when he watched Ratchanok Intanon win the Women's World Championship. It was 11 years ago.",
+    "bbox": [
+      {
+        "frame": 3873,
+        "enabled": false,
+        "rotation": 0,
+        "x": 24.134199134199108,
+        "y": 6.902356902356871,
+        "width": 17.424242424242376,
+        "height": 76.19047619047595,
+        "time": 154.92,
+        "labels": "Knowledge-Only",
+        "description": "23 years of age, Vitidsarn. As Gill said, he's the current world champion, First Thai to achieve the feat. He was a three-time junior world champion as well. Said he was inspired, really, when he watched Ratchanok Intanon win the Women's World Championship. It was 11 years ago."
+      }
+    ]
+  },
+  {
+    "start": "00:02:55,800",
+    "end": "00:03:14,340",
+    "text": "There's his record. Just dropped the one game. That was against Kenta Nishimoto. When you look at some of the names he's played, I mean, if he's going to become Olympic champion, he will certainly have done it the hard way. Nishimoto, Shi Yuqi, Lee, and if he wins today, Axelsen, no one can ever say he wasn't a worthy winner.",
+    "bbox": [
+      {
+        "frame": 4403,
+        "enabled": false,
+        "rotation": 0,
+        "x": 14.61038961038961,
+        "y": 55.387205387205384,
+        "width": 72.72727272727272,
+        "height": 40.211640211640216,
+        "time": 176.12,
+        "labels": "Visual-Only",
+        "description": "There's his record. Just dropped the one game. That was against Kenta Nishimoto. When you look at some of the names he's played, I mean, if he's going to become Olympic champion, he will certainly have done it the hard way. Nishimoto, Shi Yuqi, Lee, and if he wins today, Axelsen, no one can ever say he wasn't a worthy winner."
+      }
+    ]
+  },
+  {
+    "start": "00:03:15,060",
+    "end": "00:03:28,789",
+    "text": "No, absolutely. And he's such a talented individual. his racket skills, absolutely supreme. and he's guaranteed an Olympic medal, which is a first ever in badminton for a player from Thailand.",
+    "bbox": [
+      {
+        "frame": 4886,
+        "enabled": false,
+        "rotation": 0,
+        "x": 26.839826839826813,
+        "y": 14.98316498316493,
+        "width": 16.450216450216328,
+        "height": 81.19288119288098,
+        "time": 195.44,
+        "labels": "Knowledge-Only",
+        "description": "No, absolutely. And he's such a talented individual. his racket skills, absolutely supreme. and he's guaranteed an Olympic medal, which is a first ever in badminton for a player from Thailand."
+      }
+    ]
+  },
+  {
+    "start": "00:03:28,835",
+    "end": "00:03:35,479",
+    "text": "Yep, in any discipline. But to win the gold, he's got to beat this man, and that is far easier said than done.",
+    "bbox": [
+      {
+        "frame": 5049,
+        "enabled": false,
+        "rotation": 0,
+        "x": 38.96103896103892,
+        "y": 3.6315536315535946,
+        "width": 33.9826839826838,
+        "height": 96.36844636844592,
+        "time": 201.96,
+        "labels": "Visual-Only",
+        "description": "Yep, in any discipline. But to win the gold, <he>'s got to beat this man, and that is far easier said than done."
+      },
+      {
+        "frame": 5318,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.29004329004323,
+        "y": 21.524771524771484,
+        "width": 20.454545454545332,
+        "height": 72.53487253487232,
+        "time": 212.72,
+        "labels": "Visual-Only",
+        "description": "Yep, in any discipline. But to win the gold, he's got to beat <this man>, and that is far easier said than done."
+      }
+    ]
+  },
+  {
+    "start": "00:03:36,000",
+    "end": "00:04:07,780",
+    "text": "He's 30 now, Axelsen, currently ranked number 2. but he spent well over a year in total in top spot. and that is a perfect record: 5 games, or 5 matches, 5 wins, not dropped a game to this point. Rather bruised Lakshya Sen in the semi-final, though Sen did have game points in the first game. After that, it was a bit of a runaway train for the Dane.",
+    "bbox": [
+      {
+        "frame": 5411,
+        "enabled": false,
+        "rotation": 0,
+        "x": 44.26406926406921,
+        "y": 20.75517075517065,
+        "width": 13.961038961038874,
+        "height": 67.72486772486732,
+        "time": 216.44,
+        "labels": "Knowledge-Only",
+        "description": "He's 30 now, Axelsen, currently ranked number 2. but he spent well over a year in total in top spot."
+      },
+      {
+        "frame": 5622,
+        "enabled": false,
+        "rotation": 0,
+        "x": 14.61038961038961,
+        "y": 55.579605579605584,
+        "width": 72.83549783549783,
+        "height": 39.63443963443964,
+        "time": 224.88,
+        "labels": "Knowledge-Only",
+        "description": "and that is a perfect record: 5 games, or 5 matches, 5 wins, not dropped a game to this point. Rather bruised Lakshya Sen in the semi-final, though Sen did have game points in the first game. After that, it was a bit of a runaway train for the Dane."
+      }
+    ]
+  },
+  {
+    "start": "00:04:11,780",
+    "end": "00:04:16,920",
+    "text": "It's rather like his opponent. he also won the World Junior Championships, the first non-Asian to win it back in 2010.",
+    "bbox": [
+      {
+        "frame": 6254,
+        "enabled": false,
+        "rotation": 0,
+        "x": 53.57142857142857,
+        "y": 36.33958633958634,
+        "width": 6.60173160173161,
+        "height": 36.55603655603655,
+        "time": 250.16,
+        "labels": "Knowledge-Only",
+        "description": "It's rather like his opponent. <he> also won the World Junior Championships, the first non-Asian to win it back in 2010."
+      },
+      {
+        "frame": 6254,
+        "enabled": false,
+        "rotation": 0,
+        "x": 29.4372294372294,
+        "y": 47.1139971139971,
+        "width": 4.2207792207792,
+        "height": 16.54641654641651,
+        "time": 250.16,
+        "labels": "Knowledge-Only",
+        "description": "It's rather like <his opponent>. he also won the World Junior Championships, the first non-Asian to win it back in 2010."
+      }
+    ]
+  },
+  {
+    "start": "00:04:17,920",
+    "end": "00:04:32,879",
+    "text": "Now based in Dubai, of course. All kinds of reasons for that shorter travel to Asian events, climate helps his asthma, more time with the family. There were some that criticized that move, but they've probably been proved wrong.",
+    "bbox": [
+      {
+        "frame": 6473,
+        "enabled": false,
+        "rotation": 0,
+        "x": 63.52813852813852,
+        "y": 40.37999037999035,
+        "width": 5.411255411255423,
+        "height": 25.974025974025967,
+        "time": 258.92,
+        "labels": "Knowledge-Only",
+        "description": "Now based in Dubai, of course. All kinds of reasons for that shorter travel to Asian events, climate helps his asthma, more time with the family. There were some that criticized that move, but they've probably been proved wrong."
+      }
+    ]
+  },
+  {
+    "start": "00:04:33,800",
+    "end": "00:04:41,119",
+    "text": "He's won plenty of tournaments in the last three years. and now he's on the verge, potentially, of defending the biggest title of them all.",
+    "bbox": [
+      {
+        "frame": 6847,
+        "enabled": false,
+        "rotation": 0,
+        "x": 61.14718614718612,
+        "y": 22.294372294372295,
+        "width": 6.601731601731591,
+        "height": 25.204425204425174,
+        "time": 273.88,
+        "labels": "Knowledge-Only",
+        "description": "He's won plenty of tournaments in the last three years. and now he's on the verge, potentially, of defending the biggest title of them all."
+      }
+    ]
+  },
+  {
+    "start": "00:04:46,000",
+    "end": "00:04:47,759",
+    "text": "Says he loves a big crowd, but he's got one here.",
+    "bbox": [
+      {
+        "frame": 7128,
+        "enabled": false,
+        "rotation": 0,
+        "x": 65.58441558441554,
+        "y": 28.06637806637803,
+        "width": 12.33766233766231,
+        "height": 64.83886483886467,
+        "time": 285.12,
+        "labels": "Knowledge-Only",
+        "description": "Says he loves a big crowd"
+      },
+      {
+        "frame": 7128,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.7575757575757549,
+        "y": 0.5531505531505079,
+        "width": 98.9177489177486,
+        "height": 30.014430014429983,
+        "time": 285.12,
+        "labels": "Knowledge-Only",
+        "description": "but he's got one here."
+      }
+    ]
+  },
+  {
+    "start": "00:04:48,759",
+    "end": "00:04:55,639",
+    "text": "Iris Metspalu of Estonia has the honor. one of the biggest days of her career as an umpire in charge of this men's singles final.",
+    "bbox": [
+      {
+        "frame": 7230,
+        "enabled": false,
+        "rotation": 0,
+        "x": 27.92207792207787,
+        "y": 3.05435305435304,
+        "width": 40.692640692640545,
+        "height": 96.94564694564669,
+        "time": 289.2,
+        "labels": "Visual-Only",
+        "description": "Iris Metspalu of Estonia has the honor. one of the biggest days of her career as an umpire in charge of this men's singles final."
+      },
+      {
+        "frame": 7230,
+        "enabled": false,
+        "rotation": 0,
+        "x": 14.61038961038961,
+        "y": 81.93843193843193,
+        "width": 72.72727272727272,
+        "height": 13.660413660413662,
+        "time": 289.2,
+        "labels": "Visual-Only",
+        "description": "Iris Metspalu of Estonia has the honor. one of the biggest days of her career as an umpire in charge of this men's singles final."
+      }
+    ]
+  },
+  {
+    "start": "00:04:57,000",
+    "end": "00:05:01,399",
+    "text": "Uh, we've got two Europeans, actually because Paul Buffham from Great Britain is the service judge.",
+    "bbox": [
+      {
+        "frame": 7456,
+        "enabled": false,
+        "rotation": 0,
+        "x": 6.818181818181798,
+        "y": 8.441558441558438,
+        "width": 36.68831168831162,
+        "height": 91.55844155844152,
+        "time": 298.24,
+        "labels": "Visual-Only",
+        "description": "Uh, we've got two Europeans, actually because Paul Buffham from Great Britain is the service judge."
+      },
+      {
+        "frame": 7456,
+        "enabled": false,
+        "rotation": 0,
+        "x": 14.610389610389618,
+        "y": 82.13083213083212,
+        "width": 72.72727272727272,
+        "height": 13.275613275613281,
+        "time": 298.24,
+        "labels": "Visual-Only",
+        "description": "Uh, we've got two Europeans, actually because Paul Buffham from Great Britain is the service judge."
+      }
+    ]
+  },
+  {
+    "start": "00:05:06,399",
+    "end": "00:05:29,559",
+    "text": "It has created a fantastic atmosphere, the La Chapelle Arena, since we began. Seems like, seems like a light years away. It's only 10 days ago. We've had huge crowds every single day, and wonderfully supported by not just the locals, not just the French, but we've had flags of just about every competing nation in here."
+  },
+  {
+    "start": "00:05:33,000",
+    "end": "00:05:37,540",
+    "text": "He's trying to make history for Thailand. He's made some already, win or lose, but he's trying to get that gold.",
+    "bbox": [
+      {
+        "frame": 8334,
+        "enabled": false,
+        "rotation": 0,
+        "x": 29.870129870129862,
+        "y": 15.945165945165925,
+        "width": 21.86147186147182,
+        "height": 72.91967291967279,
+        "time": 333.36,
+        "labels": "Visual-Only",
+        "description": "He's trying to make history for Thailand. He's made some already, win or lose, but he's trying to get that gold."
+      }
+    ]
+  },
+  {
+    "start": "00:05:37,540",
+    "end": "00:05:47,080",
+    "text": "And, of course, Axelsen on the brink of equaling Lin Dan's record. Lin Dan, we saw a little earlier, was the coup de bâton presenter.",
+    "bbox": [
+      {
+        "frame": 8450,
+        "enabled": false,
+        "rotation": 0,
+        "x": 52.922077922077925,
+        "y": 31.52958152958153,
+        "width": 15.47619047619048,
+        "height": 57.52765752765752,
+        "time": 338,
+        "labels": "Knowledge-Only",
+        "description": "And, of course, Axelsen on the brink of equaling Lin Dan's record."
+      }
+    ]
+  },
+  {
+    "start": "00:05:51,560",
+    "end": "00:05:55,359",
+    "text": "Here we go then. Axelsen, in the men's singles final, will serve first.",
+    "bbox": [
+      {
+        "frame": 8803,
+        "enabled": false,
+        "rotation": 0,
+        "x": 47.5108225108225,
+        "y": 45.959595959595866,
+        "width": 6.818181818181847,
+        "height": 30.784030784030726,
+        "time": 352.12,
+        "labels": "Visual-Only",
+        "description": "Here we go then. Axelsen, in the men's singles final, will serve first."
+      }
+    ]
+  },
+  {
+    "start": "00:06:06,810",
+    "end": "00:06:22,680",
+    "text": "No question, these two have been the two standout players in this men's singles event. And what we, what you always desperately want in a gold medal match at the Olympic Game, is you want both men to produce their best at the same time. and then you'll get, I'm sure, fireworks for these two.",
+    "bbox": [
+      {
+        "frame": 9179,
+        "enabled": false,
+        "rotation": 0,
+        "x": 63.52813852813852,
+        "y": 28.643578643578643,
+        "width": 3.4632034632034583,
+        "height": 16.93121693121693,
+        "time": 367.16,
+        "labels": "Visual-Only",
+        "description": "No question, these two have been the two standout players in this men's singles event. And what we, what you always desperately want in a gold medal match at the Olympic Game, is you want both men to produce their best at the same time. and then you'll get, I'm sure, fireworks for these two."
+      },
+      {
+        "frame": 9179,
+        "enabled": false,
+        "rotation": 0,
+        "x": 55.30303030303031,
+        "y": 46.72919672919657,
+        "width": 9.523809523809454,
+        "height": 31.168831168831023,
+        "time": 367.16,
+        "labels": "Visual-Only",
+        "description": "No question, these two have been the two standout players in this men's singles event. And what we, what you always desperately want in a gold medal match at the Olympic Game, is you want both men to produce their best at the same time. and then you'll get, I'm sure, fireworks for these two."
+      }
+    ]
+  },
+  {
+    "start": "00:06:32,080",
+    "end": "00:06:32,640",
+    "text": "So canny leave that from Axelsen.",
+    "bbox": [
+      {
+        "frame": 9742,
+        "enabled": false,
+        "rotation": 0,
+        "x": 31.385281385281388,
+        "y": 55.1948051948052,
+        "width": 12.337662337662335,
+        "height": 21.74122174122174,
+        "time": 389.68,
+        "labels": "Visual-Only",
+        "description": "So canny leave that from Axelsen."
+      }
+    ]
+  },
+  {
+    "start": "00:07:11,040",
+    "end": "00:07:23,110",
+    "text": "Ha! Statement of intent right at the start from the Thai. That's just a good well to react to the net cord, but he couldn't react to that.",
+    "bbox": [
+      {
+        "frame": 10272,
+        "enabled": false,
+        "rotation": 0,
+        "x": 54.761904761904745,
+        "y": 24.02597402597399,
+        "width": 5.411255411255402,
+        "height": 23.66522366522364,
+        "time": 410.88,
+        "labels": "Visual-Only",
+        "description": "Statement of intent right at the start from the Thai."
+      },
+      {
+        "frame": 10980,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.10822510822510818,
+        "y": 26.71957671957671,
+        "width": 62.878787878787826,
+        "height": 67.34006734006728,
+        "time": 439.2,
+        "labels": "Visual-Only",
+        "description": "That's just a good well to react to the net cord,"
+      },
+      {
+        "frame": 11056,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.4329004329004304,
+        "y": 17.291967291967243,
+        "width": 58.87445887445858,
+        "height": 64.0692640692637,
+        "time": 442.24,
+        "labels": "Visual-Only",
+        "description": "but he couldn't react to that."
+      }
+    ]
+  },
+  {
+    "start": "00:07:26,830",
+    "end": "00:08:04,489",
+    "text": "No, and I'm going to be very interested in how Viktor Axelsen approaches this match, Trevor, because I thought he was a little bit passive at the start of his semi-final against Lakshya Sen. If I think back to him winning gold in Tokyo, Viktor Axelsen, his attacking play, his angle of the attack when he played against Chen Long 3 years ago, was absolutely superb. and I didn't see that attacking style at the start of his semi-final. Whether he wants to just work his way into this final as well, I don't know. It's going to be interesting.",
+    "bbox": [
+      {
+        "frame": 11189,
+        "enabled": false,
+        "rotation": 0,
+        "x": 49.02597402597403,
+        "y": 12.674362674362605,
+        "width": 25.649350649350545,
+        "height": 87.32563732563715,
+        "time": 447.56,
+        "labels": "Both",
+        "description": "No, and I'm going to be very interested in how Viktor Axelsen approaches this match, Trevor, because I thought he was a little bit passive at the start of his semi-final against Lakshya Sen. If I think back to him winning gold in Tokyo, Viktor Axelsen, his attacking play, his angle of the attack when he played against Chen Long 3 years ago, was absolutely superb. and I didn't see that attacking style at the start of his semi-final. Whether he wants to just work his way into this final as well, I don't know. It's going to be interesting."
+      }
+    ]
+  },
+  {
+    "start": "00:08:25,480",
+    "end": "00:08:46,040",
+    "text": "I'm not absolutely convinced that came off the middle of the racket but it doesn't matter. There's a little, uh, grin from one of the coaches. The most important thing from Kunlavut's point of view, I think, is to not let Viktor get on a roll, because we've seen what happens when Axelsen is pumped up and firing.",
+    "bbox": [
+      {
+        "frame": 12511,
+        "enabled": false,
+        "rotation": 0,
+        "x": 34.95670995670996,
+        "y": 35.56998556998557,
+        "width": 11.038961038961036,
+        "height": 18.085618085618083,
+        "time": 500.44,
+        "labels": "Visual-Only",
+        "description": "I'm not absolutely convinced that came off the middle of the racket but it doesn't matter."
+      },
+      {
+        "frame": 12673,
+        "enabled": false,
+        "rotation": 0,
+        "x": 8.549783549783523,
+        "y": 16.522366522366337,
+        "width": 37.66233766233746,
+        "height": 83.47763347763261,
+        "time": 506.92,
+        "labels": "Visual-Only",
+        "description": "There's a little, uh, grin from one of the coaches."
+      },
+      {
+        "frame": 12968,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.42424242424241,
+        "y": 40.95719095719085,
+        "width": 10.389610389610343,
+        "height": 38.095238095238045,
+        "time": 518.72,
+        "labels": "Knowledge-Only",
+        "description": "The most important thing from <Kunlavut>'s point of view, I think, is to not let Viktor get on a roll, because we've seen what happens when Axelsen is pumped up and firing."
+      },
+      {
+        "frame": 12968,
+        "enabled": false,
+        "rotation": 0,
+        "x": 53.67965367965367,
+        "y": 15.945165945165915,
+        "width": 18.50649350649344,
+        "height": 84.05483405483399,
+        "time": 518.72,
+        "labels": "Knowledge-Only",
+        "description": "The most important thing from Kunlavut's point of view, I think, is to not let <Viktor> get on a roll, because we've seen what happens when <Axelsen> is pumped up and firing."
+      }
+    ]
+  },
+  {
+    "start": "00:08:56,800",
+    "end": "00:08:57,480",
+    "text": "Put that wide.",
+    "bbox": [
+      {
+        "frame": 13365,
+        "enabled": false,
+        "rotation": 0,
+        "x": 51.4069264069264,
+        "y": 22.101972101972102,
+        "width": 7.034632034632035,
+        "height": 23.08802308802309,
+        "time": 534.6,
+        "labels": "Visual-Only",
+        "description": "Put that wide."
+      }
+    ]
+  },
+  {
+    "start": "00:08:58,000",
+    "end": "00:09:20,640",
+    "text": "Some interesting comments from Axelsen, actually, just reading through them. He was talking about, in previous years, when he was younger and he had a big match coming up like this, and he was calm. He felt he should have been more energized. and now he's learned to, no, I don't need to be like that, And just give myself quiet mental preparation before a huge occasion like this one.",
+    "bbox": [
+      {
+        "frame": 13716,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.614718614718534,
+        "y": 46.92159692159682,
+        "width": 8.008658008658005,
+        "height": 30.59163059163053,
+        "time": 548.64,
+        "labels": "Knowledge-Only",
+        "description": "Some interesting comments from Axelsen, actually, just reading through them. He was talking about, in previous years, when he was younger and he had a big match coming up like this, and he was calm. He felt he should have been more energized. and now he's learned to, no, I don't need to be like that, And just give myself quiet mental preparation before a huge occasion like this one."
+      }
+    ]
+  },
+  {
+    "start": "00:09:24,720",
+    "end": "00:09:46,520",
+    "text": "Superb shot! That's brilliant! That's interesting, you know, Trevor, because that then explains, uh, after he won his semi-final, Viktor Axelsen, there was no celebration at all. It was all, you know, this is only a stepping stone towards the ultimate goal. Yeah, he's got a, a coach that helps him with the, the mental side, specifically.",
+    "bbox": [
+      {
+        "frame": 14082,
+        "enabled": false,
+        "rotation": 0,
+        "x": 53.2467532467532,
+        "y": 37.686387686387604,
+        "width": 9.523809523809469,
+        "height": 16.546416546416477,
+        "time": 563.28,
+        "labels": "Visual-Only",
+        "description": "Superb shot! That's brilliant!"
+      },
+      {
+        "frame": 14450,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.07359307359307,
+        "y": 12.674362674362568,
+        "width": 38.203463203463095,
+        "height": 87.3256373256369,
+        "time": 578,
+        "labels": "Knowledge-Only",
+        "description": "That's interesting, you know, Trevor, because that then explains, uh, after he won his semi-final, Viktor Axelsen, there was no celebration at all. It was all, you know, this is only a stepping stone towards the ultimate goal. Yeah, he's got a, a coach that helps him with the, the mental side, specifically."
+      }
+    ]
+  },
+  {
+    "start": "00:09:51,230",
+    "end": "00:09:52,560",
+    "text": "That's a good net shot.",
+    "bbox": [
+      {
+        "frame": 14757,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.86147186147186,
+        "y": 44.420394420394416,
+        "width": 11.471861471861473,
+        "height": 31.55363155363155,
+        "time": 590.28,
+        "labels": "Visual-Only",
+        "description": "That's a good net shot."
+      }
+    ]
+  },
+  {
+    "start": "00:10:05,230",
+    "end": "00:10:08,200",
+    "text": "Well, they've got us off to a hugely entertaining start, these two.",
+    "bbox": [
+      {
+        "frame": 15109,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.116883116883116,
+        "y": 39.22558922558916,
+        "width": 6.16883116883113,
+        "height": 21.164021164021115,
+        "time": 604.36,
+        "labels": "Visual-Only",
+        "description": "Well, they've got us off to a hugely entertaining start, these two."
+      },
+      {
+        "frame": 15109,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.316017316017295,
+        "y": 53.07840307840295,
+        "width": 10.822510822510742,
+        "height": 34.43963443963436,
+        "time": 604.36,
+        "labels": "Visual-Only",
+        "description": "Well, they've got us off to a hugely entertaining start, these two."
+      }
+    ]
+  },
+  {
+    "start": "00:10:14,200",
+    "end": "00:10:19,009",
+    "text": "It was a nice idea, the attempted disguised straight drop, fast drop.",
+    "bbox": [
+      {
+        "frame": 15313,
+        "enabled": false,
+        "rotation": 0,
+        "x": 27.38095238095238,
+        "y": 7.864357864357823,
+        "width": 27.272727272727238,
+        "height": 92.13564213564194,
+        "time": 612.52,
+        "labels": "Visual-Only",
+        "description": "It was a nice idea, the attempted disguised straight drop, fast drop."
+      }
+    ]
+  },
+  {
+    "start": "00:10:25,400",
+    "end": "00:10:26,610",
+    "text": "Good flick serve too.",
+    "bbox": [
+      {
+        "frame": 15599,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.75324675324675,
+        "y": 45.95959595959588,
+        "width": 7.467532467532406,
+        "height": 30.784030784030747,
+        "time": 623.96,
+        "labels": "Visual-Only",
+        "description": "Good flick serve too."
+      }
+    ]
+  },
+  {
+    "start": "00:10:32,800",
+    "end": "00:10:35,569",
+    "text": "There, here it was. reverse slice, straight.",
+    "bbox": [
+      {
+        "frame": 15797,
+        "enabled": false,
+        "rotation": 0,
+        "x": 36.25541125541126,
+        "y": 17.0995670995671,
+        "width": 8.225108225108228,
+        "height": 28.090428090428087,
+        "time": 631.88,
+        "labels": "Visual-Only",
+        "description": "There, here it was. reverse slice, straight."
+      }
+    ]
+  },
+  {
+    "start": "00:10:42,290",
+    "end": "00:10:44,040",
+    "text": "Oh, this is fantastic stuff!",
+    "bbox": [
+      {
+        "frame": 16059,
+        "enabled": false,
+        "rotation": 0,
+        "x": 50.10822510822508,
+        "y": 42.1115921115921,
+        "width": 13.744588744588734,
+        "height": 12.313612313612301,
+        "time": 642.36,
+        "labels": "Visual-Only",
+        "description": "Oh, this is fantastic stuff!"
+      },
+      {
+        "frame": 16059,
+        "enabled": false,
+        "rotation": 0,
+        "x": 39.17748917748915,
+        "y": 50.38480038480031,
+        "width": 9.523809523809508,
+        "height": 32.13083213083208,
+        "time": 642.36,
+        "labels": "Visual-Only",
+        "description": "Oh, this is fantastic stuff!"
+      }
+    ]
+  },
+  {
+    "start": "00:10:48,480",
+    "end": "00:10:57,400",
+    "text": "Just the wrong side. He wants to have a look via the technology, Axelsen. My first impression was that it just missed the line, but it's close.",
+    "bbox": [
+      {
+        "frame": 16199,
+        "enabled": false,
+        "rotation": 0,
+        "x": 34.95670995670996,
+        "y": 45.57479557479557,
+        "width": 0.6493506493506492,
+        "height": 1.154401154401154,
+        "time": 647.96,
+        "labels": "Visual-Only",
+        "description": "Just the wrong side."
+      },
+      {
+        "frame": 16244,
+        "enabled": false,
+        "rotation": 0,
+        "x": 54.220779220779214,
+        "y": 44.80519480519477,
+        "width": 5.303030303030278,
+        "height": 40.981240981240944,
+        "time": 649.76,
+        "labels": "Visual-Only",
+        "description": "He wants to have a look via the technology, Axelsen."
+      },
+      {
+        "frame": 16199,
+        "enabled": false,
+        "rotation": 0,
+        "x": 34.956709956709474,
+        "y": 45.57479557479457,
+        "width": 0.7575757575753747,
+        "height": 1.154401154401328,
+        "time": 647.96,
+        "labels": "Visual-Only",
+        "description": "My first impression was that it just missed the line, but it's close."
+      }
+    ]
+  },
+  {
+    "start": "00:11:05,229",
+    "end": "00:11:10,409",
+    "text": "But that rally was pure class from both. Exactly what you want to see on a gold medal match in the Olympic Games.",
+    "bbox": [
+      {
+        "frame": 16059,
+        "enabled": false,
+        "rotation": 0,
+        "x": 50.108225108224836,
+        "y": 42.496392496392474,
+        "width": 13.852813852813767,
+        "height": 11.928811928811806,
+        "time": 642.36,
+        "labels": "Visual-Only",
+        "description": "But that rally was pure class from both. Exactly what you want to see on a gold medal match in the Olympic Games."
+      },
+      {
+        "frame": 16059,
+        "enabled": false,
+        "rotation": 0,
+        "x": 39.17748917748901,
+        "y": 50.76960076960051,
+        "width": 9.632034632034577,
+        "height": 31.74603174603136,
+        "time": 642.36,
+        "labels": "Visual-Only",
+        "description": "But that rally was pure class from both. Exactly what you want to see on a gold medal match in the Olympic Games."
+      }
+    ]
+  },
+  {
+    "start": "00:11:10,409",
+    "end": "00:11:13,250",
+    "text": "Did it clip? Oh, it did. It did.",
+    "bbox": [
+      {
+        "frame": 16818,
+        "enabled": false,
+        "rotation": 0,
+        "x": 48.26839826839813,
+        "y": 50.3848003848003,
+        "width": 6.601731601731546,
+        "height": 3.8480038480036884,
+        "time": 672.72,
+        "labels": "Visual-Only",
+        "description": "Did it clip? Oh, it did. It did."
+      },
+      {
+        "frame": 16818,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.662337662337656,
+        "y": 83.09283309283309,
+        "width": 25.000000000000007,
+        "height": 14.622414622414626,
+        "time": 672.72,
+        "labels": "Visual-Only",
+        "description": "Did it clip? Oh, it did. It did."
+      }
+    ]
+  },
+  {
+    "start": "00:11:20,000",
+    "end": "00:11:37,890",
+    "text": "I think, actually, Axelsen's challenge record, I was reading it somewhere, it's pretty much the best there is. Is it really? Yeah. Certainly right up there. Yeah. Which either means he's got excellent eyesight, or line judges don't like him, one of the two.",
+    "bbox": [
+      {
+        "frame": 17018,
+        "enabled": false,
+        "rotation": 0,
+        "x": 41.77489177489176,
+        "y": 18.25396825396819,
+        "width": 28.679653679653615,
+        "height": 81.7460317460316,
+        "time": 680.72,
+        "labels": "Knowledge-Only",
+        "description": "I think, actually, Axelsen's challenge record, I was reading it somewhere, it's pretty much the best there is. Is it really? Yeah. Certainly right up there. Yeah. Which either means he's got excellent eyesight, or line judges don't like him, one of the two."
+      }
+    ]
+  },
+  {
+    "start": "00:11:40,350",
+    "end": "00:11:44,320",
+    "text": "So, nip and tuck so far.",
+    "bbox": [
+      {
+        "frame": 17521,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709956,
+        "y": 4.59355459355459,
+        "width": 13.528138528138529,
+        "height": 10.582010582010575,
+        "time": 700.84,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 9559,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 22.51082251082251,
+        "height": 10.197210197210197,
+        "time": 382.36,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 9867,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 22.402597402597397,
+        "height": 10.582010582010582,
+        "time": 394.68,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 10886,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 22.51082251082251,
+        "height": 10.197210197210197,
+        "time": 435.44,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 11753,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 22.51082251082251,
+        "height": 10.38961038961039,
+        "time": 470.12,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 12717,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 22.51082251082251,
+        "height": 10.38961038961039,
+        "time": 508.68,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 13773,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 22.29437229437229,
+        "height": 10.774410774410775,
+        "time": 550.92,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 14213,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709954,
+        "y": 4.593554593554588,
+        "width": 22.402597402597397,
+        "height": 10.197210197210193,
+        "time": 568.52,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      },
+      {
+        "frame": 15092,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 13.744588744588745,
+        "height": 10.582010582010582,
+        "time": 603.68,
+        "labels": "Visual-Only",
+        "description": "So, nip and tuck so far."
+      }
+    ]
+  },
+  {
+    "start": "00:11:50,640",
+    "end": "00:11:54,089",
+    "text": "Late decision, but the right one from Vitidsarn.",
+    "bbox": [
+      {
+        "frame": 17722,
+        "enabled": false,
+        "rotation": 0,
+        "x": 40.909090909090914,
+        "y": 43.65079365079366,
+        "width": 5.735930735930726,
+        "height": 21.164021164021133,
+        "time": 708.88,
+        "labels": "Visual-Only",
+        "description": "Late decision, but the right one from Vitidsarn."
+      }
+    ]
+  },
+  {
+    "start": "00:12:01,270",
+    "end": "00:12:07,630",
+    "text": "He's won a couple of World Tour titles in the last year, the Thai, in India and back home in Thailand.",
+    "bbox": [
+      {
+        "frame": 18050,
+        "enabled": false,
+        "rotation": 0,
+        "x": 8.116883116883116,
+        "y": 25.56517556517556,
+        "width": 7.792207792207792,
+        "height": 9.812409812409815,
+        "time": 722,
+        "labels": "Knowledge-Only",
+        "description": "He's won a couple of World Tour titles in the last year, the Thai, in India and back home in Thailand."
+      }
+    ]
+  },
+  {
+    "start": "00:12:07,630",
+    "end": "00:12:08,830",
+    "text": "Too much angle on that.",
+    "bbox": [
+      {
+        "frame": 18147,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.98701298701299,
+        "y": 19.40836940836941,
+        "width": 7.467532467532472,
+        "height": 27.128427128427134,
+        "time": 725.88,
+        "labels": "Visual-Only",
+        "description": "Too much angle on that."
+      }
+    ]
+  },
+  {
+    "start": "00:12:13,200",
+    "end": "00:12:40,010",
+    "text": "They certainly both look relaxed enough, don't they, for a match of this magnitude? It is absolutely amazing. Might change a little bit if we get to the business end of a, of a tight third game decider. we'll see. At the moment, they both look really well equipped to give their best in this final.",
+    "bbox": [
+      {
+        "frame": 18339,
+        "enabled": false,
+        "rotation": 0,
+        "x": 14.826839826839814,
+        "y": 9.018759018758914,
+        "width": 53.35497835497816,
+        "height": 90.98124098124023,
+        "time": 733.56,
+        "labels": "Visual-Only",
+        "description": "They certainly both look relaxed enough, don't they, for a match of this magnitude? It is absolutely amazing. Might change a little bit if we get to the business end of a, of a tight third game decider. we'll see."
+      },
+      {
+        "frame": 18585,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.753246753246735,
+        "y": 12.28956228956223,
+        "width": 30.62770562770547,
+        "height": 87.7104377104375,
+        "time": 743.4,
+        "labels": "Visual-Only",
+        "description": "They certainly both look relaxed enough, don't they, for a match of this magnitude? It is absolutely amazing. Might change a little bit if we get to the business end of a, of a tight third game decider. we'll see."
+      },
+      {
+        "frame": 18903,
+        "enabled": false,
+        "rotation": 0,
+        "x": 41.883116883116884,
+        "y": 33.453583453583455,
+        "width": 5.411255411255406,
+        "height": 19.62481962481962,
+        "time": 756.12,
+        "labels": "Visual-Only",
+        "description": "At the moment, they both look really well equipped to give their best in this final."
+      },
+      {
+        "frame": 18903,
+        "enabled": false,
+        "rotation": 0,
+        "x": 47.07792207792204,
+        "y": 46.536796536796494,
+        "width": 7.142857142857166,
+        "height": 30.206830206830166,
+        "time": 756.12,
+        "labels": "Visual-Only",
+        "description": "At the moment, they both look really well equipped to give their best in this final."
+      }
+    ]
+  },
+  {
+    "start": "00:13:03,830",
+    "end": "00:13:09,109",
+    "text": "No, that's overdone it. It's the right shot, wasn't it? Just the wrong execution. And he's been a wrong foot, the Dane.",
+    "bbox": [
+      {
+        "frame": 19524,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.121212121212096,
+        "y": 38.26358826358822,
+        "width": 11.688311688311707,
+        "height": 16.931216931216905,
+        "time": 780.96,
+        "labels": "Visual-Only",
+        "description": "No, that's overdone it. It's the right shot, wasn't it? Just the wrong execution."
+      },
+      {
+        "frame": 19487,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.290043290043215,
+        "y": 55.96440596440595,
+        "width": 12.012987012986986,
+        "height": 34.63203463203459,
+        "time": 779.48,
+        "labels": "Visual-Only",
+        "description": "And he's been a wrong foot, the Dane."
+      }
+    ]
+  },
+  {
+    "start": "00:13:10,270",
+    "end": "00:13:29,490",
+    "text": "Yeah, and, and that's what all opponents of Viktor Axelsen need to focus on: wrong-footing him. because he's such a tall man, he's got such a good reach. but, of course, being tall, it's very difficult to change direction. Yeah. Yeah, if you can get him on the turn, you can potentially get some joy.",
+    "bbox": [
+      {
+        "frame": 19815,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.3246753246753239,
+        "y": 30.952380952380892,
+        "width": 27.4891774891774,
+        "height": 69.04761904761891,
+        "time": 792.6,
+        "labels": "Knowledge-Only",
+        "description": "Yeah, and, and that's what all opponents of <Viktor Axelsen> need to focus on: wrong-footing <him>. because <he>'s such a tall man, <he>'s got such a good reach. but, of course, being tall, it's very difficult to change direction. Yeah. Yeah, if you can get him on the turn, you can potentially get some joy."
+      },
+      {
+        "frame": 19815,
+        "enabled": false,
+        "rotation": 0,
+        "x": 39.285714285714285,
+        "y": 42.496392496392495,
+        "width": 22.51082251082251,
+        "height": 46.36844636844637,
+        "time": 792.6,
+        "labels": "Knowledge-Only",
+        "description": "Yeah, and, and that's what all <opponents of Viktor Axelsen> need to focus on: wrong-footing him. because he's such a tall man, he's got such a good reach. but, of course, being tall, it's very difficult to change direction. Yeah. Yeah, if you can get him on the turn, you can potentially get some joy."
+      }
+    ]
+  },
+  {
+    "start": "00:13:46,720",
+    "end": "00:13:55,409",
+    "text": "So, for the first time in this final, a little bit of daylight on that scoreboard. Yeah, and five of the last six points. I think that's telling.",
+    "bbox": [
+      {
+        "frame": 20678,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709958,
+        "y": 4.593554593554593,
+        "width": 13.528138528138529,
+        "height": 10.582010582010582,
+        "time": 827.12,
+        "labels": "Visual-Only",
+        "description": "So, for the first time in this final, a little bit of daylight on that scoreboard."
+      },
+      {
+        "frame": 15092,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484814,
+        "y": 4.59355459355451,
+        "width": 13.63636363636351,
+        "height": 10.582010582010424,
+        "time": 603.68,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      },
+      {
+        "frame": 17521,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709933,
+        "y": 4.593554593554538,
+        "width": 13.744588744588635,
+        "height": 10.582010582010447,
+        "time": 700.84,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      },
+      {
+        "frame": 17860,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 13.41991341991342,
+        "height": 10.197210197210197,
+        "time": 714.4,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      },
+      {
+        "frame": 18311,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.978354978354979,
+        "width": 13.311688311688313,
+        "height": 10.197210197210195,
+        "time": 732.44,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      },
+      {
+        "frame": 19659,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 13.636363636363633,
+        "height": 10.38961038961039,
+        "time": 786.36,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      },
+      {
+        "frame": 20635,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935066,
+        "y": 4.785954785954779,
+        "width": 13.41991341991342,
+        "height": 10.389610389610384,
+        "time": 825.4,
+        "labels": "Visual-Only",
+        "description": "Yeah, and five of the last six points. I think that's telling."
+      }
+    ]
+  },
+  {
+    "start": "00:14:16,330",
+    "end": "00:14:17,280",
+    "text": "Oh my goodness! Trickery!",
+    "bbox": [
+      {
+        "frame": 21397,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.103896103896076,
+        "y": 46.53679653679644,
+        "width": 8.333333333333288,
+        "height": 30.784030784030712,
+        "time": 855.88,
+        "labels": "Visual-Only",
+        "description": "Oh my goodness! Trickery!"
+      }
+    ]
+  },
+  {
+    "start": "00:14:29,000",
+    "end": "00:14:55,749",
+    "text": "Oh, it's landed in. Perfect placement from Axelsen, and Vitidsarn Unable to make the right decision. Dan Lin watching on, fascinated. That's the man who's won Successive gold medals.",
+    "bbox": [
+      {
+        "frame": 21710,
+        "enabled": false,
+        "rotation": 0,
+        "x": 63.74458874458874,
+        "y": 43.65079365079365,
+        "width": 0.7575757575757555,
+        "height": 1.7316017316017311,
+        "time": 868.4,
+        "labels": "Visual-Only",
+        "description": "Oh, it's landed in."
+      },
+      {
+        "frame": 21665,
+        "enabled": false,
+        "rotation": 0,
+        "x": 32.792207792207755,
+        "y": 52.308802308802306,
+        "width": 9.090909090909086,
+        "height": 23.665223665223653,
+        "time": 866.6,
+        "labels": "Visual-Only",
+        "description": "Perfect placement from Axelsen,"
+      },
+      {
+        "frame": 21704,
+        "enabled": false,
+        "rotation": 0,
+        "x": 54.97835497835498,
+        "y": 29.22077922077922,
+        "width": 6.3852813852813854,
+        "height": 18.278018278018283,
+        "time": 868.16,
+        "labels": "Visual-Only",
+        "description": "and Vitidsarn Unable to make the right decision."
+      }
+    ]
+  },
+  {
+    "start": "00:14:56,270",
+    "end": "00:15:08,869",
+    "text": "We've got royalty in the building, too. Fact, the King and Queen of Denmark were here. I think they were here for the semi-final. Frederik X, King of Denmark.",
+    "bbox": [
+      {
+        "frame": 21854,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.53246753246748,
+        "y": 25.18037518037509,
+        "width": 18.722943722943562,
+        "height": 47.71524771524753,
+        "time": 874.16,
+        "labels": "Both",
+        "description": "We've got royalty in the building, too. Fact, <the King> and Queen of Denmark were here. I think they were here for the semi-final. Frederik X, King of Denmark."
+      }
+    ]
+  },
+  {
+    "start": "00:15:12,150",
+    "end": "00:15:41,369",
+    "text": "What a block! And then produces the winner on top of it. And that's the sort of attacking play that I remember so vividly from his final in Tokyo, Axelsen. Look at that! That is inch-perfect, threaded down the line, and immediately after he's been under severe pressure. Yeah, that was the block, and after that came the bullet. And it's five points clear now.",
+    "bbox": [
+      {
+        "frame": 22780,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.6580086580086,
+        "y": 60.966810966810826,
+        "width": 24.783549783549706,
+        "height": 20.971620971620894,
+        "time": 911.2,
+        "labels": "Visual-Only",
+        "description": "What a block!"
+      },
+      {
+        "frame": 22835,
+        "enabled": false,
+        "rotation": 0,
+        "x": 29.43722943722944,
+        "y": 46.72919672919672,
+        "width": 8.22510822510822,
+        "height": 34.63203463203464,
+        "time": 913.4,
+        "labels": "Both",
+        "description": "And then produces the winner on top of it. And that's the sort of attacking play that I remember so vividly from his final in Tokyo, Axelsen."
+      },
+      {
+        "frame": 23147,
+        "enabled": false,
+        "rotation": 0,
+        "x": 41.55844155844156,
+        "y": 3.2467532467532463,
+        "width": 17.857142857142858,
+        "height": 88.5040885040885,
+        "time": 925.88,
+        "labels": "Visual-Only",
+        "description": "Look at that! That is inch-perfect, threaded down the line, and immediately after he's been under severe pressure."
+      },
+      {
+        "frame": 23045,
+        "enabled": false,
+        "rotation": 0,
+        "x": 27.48917748917749,
+        "y": 0.5531505531504891,
+        "width": 72.40259740259708,
+        "height": 76.96007696007658,
+        "time": 921.8,
+        "labels": "Visual-Only",
+        "description": "Yeah, that was <the block>, and after <that> came the bullet."
+      },
+      {
+        "frame": 23142,
+        "enabled": false,
+        "rotation": 0,
+        "x": 40.90909090909091,
+        "y": 1.5151515151514707,
+        "width": 19.588744588744536,
+        "height": 92.15969215969182,
+        "time": 925.68,
+        "labels": "Visual-Only",
+        "description": "Yeah, that was the block, and after that came <the bullet>."
+      },
+      {
+        "frame": 23509,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709958,
+        "y": 4.785954785954786,
+        "width": 13.311688311688311,
+        "height": 10.38961038961039,
+        "time": 940.36,
+        "labels": "Visual-Only",
+        "description": "And it's five points clear now."
+      }
+    ]
+  },
+  {
+    "start": "00:15:56,260",
+    "end": "00:16:12,059",
+    "text": "Well, just where he wanted to be at the mid-game interval. Danish fans are loving it. 11-5 in Axelsen's favor. He was 5-3 down, Gill, wasn't he? He was 3-4 down.",
+    "bbox": [
+      {
+        "frame": 23960,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 5.170755170755171,
+        "width": 13.41991341991342,
+        "height": 9.812409812409813,
+        "time": 958.4,
+        "labels": "Visual-Only",
+        "description": "Well, just where he wanted to be at the mid-game interval."
+      },
+      {
+        "frame": 23993,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.10822510822510822,
+        "y": 8.249158249158247,
+        "width": 96.7532467532464,
+        "height": 91.75084175084149,
+        "time": 959.72,
+        "labels": "Visual-Only",
+        "description": "Danish fans are loving it."
+      },
+      {
+        "frame": 24015,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.978354978354979,
+        "width": 13.203463203463203,
+        "height": 10.004810004810004,
+        "time": 960.6,
+        "labels": "Visual-Only",
+        "description": "11-5 in Axelsen's favor."
+      },
+      {
+        "frame": 14210,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.593554593554593,
+        "width": 22.294372294372298,
+        "height": 10.38961038961039,
+        "time": 568.4,
+        "labels": "Visual-Only",
+        "description": "He was 5-3 down, Gill, wasn't he? He was 3-4 down."
+      }
+    ]
+  },
+  {
+    "start": "00:16:12,600",
+    "end": "00:16:15,339",
+    "text": "So what's that 8 of 9 points? 8 of 9.",
+    "bbox": [
+      {
+        "frame": 15092,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484834,
+        "y": 4.593554593554553,
+        "width": 13.636363636363532,
+        "height": 10.582010582010493,
+        "time": 603.68,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 17521,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.84848484848481,
+        "y": 4.785954785954747,
+        "width": 13.961038961038843,
+        "height": 10.389610389610255,
+        "time": 700.84,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 17860,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.74025974025971,
+        "y": 4.785954785954728,
+        "width": 13.63636363636353,
+        "height": 10.389610389610256,
+        "time": 714.4,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 18311,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935062,
+        "y": 4.978354978354917,
+        "width": 13.419913419913366,
+        "height": 10.197210197210085,
+        "time": 732.44,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 19659,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.84848484848483,
+        "y": 4.593554593554566,
+        "width": 13.744588744588688,
+        "height": 10.582010582010515,
+        "time": 786.36,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 20635,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709918,
+        "y": 4.78595478595476,
+        "width": 13.74458874458863,
+        "height": 10.38961038961027,
+        "time": 825.4,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 21836,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.978354978354979,
+        "width": 13.311688311688313,
+        "height": 10.004810004810004,
+        "time": 873.44,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 22940,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.978354978354979,
+        "width": 13.311688311688313,
+        "height": 10.004810004810004,
+        "time": 917.6,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      },
+      {
+        "frame": 23960,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.84848484848481,
+        "y": 4.785954785954731,
+        "width": 13.419913419913316,
+        "height": 10.19721019721007,
+        "time": 958.4,
+        "labels": "Visual-Only",
+        "description": "So what's that 8 of 9 points? 8 of 9."
+      }
+    ]
+  },
+  {
+    "start": "00:17:36,320",
+    "end": "00:17:42,959",
+    "text": "Sometimes, when you're playing Axelsen, it's like you throw absolutely everything you've got at him, and it still comes back with interest.",
+    "bbox": [
+      {
+        "frame": 26409,
+        "enabled": false,
+        "rotation": 0,
+        "x": 30.411255411255393,
+        "y": 43.843193843193816,
+        "width": 8.116883116883113,
+        "height": 26.551226551226527,
+        "time": 1056.36,
+        "labels": "Knowledge-Only",
+        "description": "Sometimes, when you're playing <Axelsen>, it's like you throw absolutely everything you've got at him, and it still comes back with interest."
+      },
+      {
+        "frame": 26409,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.07359307359302,
+        "y": 33.64598364598352,
+        "width": 4.870129870129806,
+        "height": 20.779220779220754,
+        "time": 1056.36,
+        "labels": "Knowledge-Only",
+        "description": "Sometimes, when <you>'re playing Axelsen, it's like <you> throw absolutely everything <you>'ve got at him, and it still comes back with interest."
+      }
+    ]
+  },
+  {
+    "start": "00:17:43,800",
+    "end": "00:17:54,180",
+    "text": "Yeah, and I think he was probably advised to take the initiative within the rally, but the defense of Axelsen is so good, he got no advantage at all.",
+    "bbox": [
+      {
+        "frame": 26717,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.53246753246751,
+        "y": 34.60798460798454,
+        "width": 4.870129870129851,
+        "height": 17.893217893217862,
+        "time": 1068.68,
+        "labels": "Visual-Only",
+        "description": "Yeah, and I think <he> was probably advised to take the initiative within the rally, but the defense of Axelsen is so good, <he> got no advantage at all."
+      },
+      {
+        "frame": 26717,
+        "enabled": false,
+        "rotation": 0,
+        "x": 47.727272727272734,
+        "y": 46.53679653679648,
+        "width": 7.575757575757572,
+        "height": 30.591630591630516,
+        "time": 1068.68,
+        "labels": "Visual-Only",
+        "description": "Yeah, and I think he was probably advised to take the initiative within the rally, but the defense of <Axelsen> is so good, he got no advantage at all."
+      }
+    ]
+  },
+  {
+    "start": "00:18:22,600",
+    "end": "00:18:23,000",
+    "text": "That's wrong.",
+    "bbox": [
+      {
+        "frame": 27492,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.121212121212025,
+        "y": 39.22558922558921,
+        "width": 10.822510822510798,
+        "height": 16.16161616161608,
+        "time": 1099.68,
+        "labels": "Visual-Only",
+        "description": "That's wrong."
+      }
+    ]
+  },
+  {
+    "start": "00:18:24,320",
+    "end": "00:18:30,599",
+    "text": "But there are times when Axelsen makes a difficult game look ridiculously easy.",
+    "bbox": [
+      {
+        "frame": 27526,
+        "enabled": false,
+        "rotation": 0,
+        "x": 28.13852813852814,
+        "y": 59.04280904280904,
+        "width": 11.471861471861468,
+        "height": 33.86243386243386,
+        "time": 1101.04,
+        "labels": "Visual-Only",
+        "description": "But there are times when Axelsen makes a difficult game look ridiculously easy."
+      }
+    ]
+  },
+  {
+    "start": "00:18:33,200",
+    "end": "00:18:40,760",
+    "text": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all.",
+    "bbox": [
+      {
+        "frame": 15092,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484816,
+        "y": 4.593554593554561,
+        "width": 13.852813852813764,
+        "height": 10.582010582010522,
+        "time": 603.68,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 17521,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.740259740259697,
+        "y": 4.593554593554524,
+        "width": 13.961038961038819,
+        "height": 10.5820105820104,
+        "time": 700.84,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 17860,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484825,
+        "y": 4.59355459355455,
+        "width": 13.528138528138465,
+        "height": 10.582010582010497,
+        "time": 714.4,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 18311,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709926,
+        "y": 4.785954785954724,
+        "width": 13.528138528138417,
+        "height": 10.389610389610247,
+        "time": 732.44,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 19659,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.632034632034594,
+        "y": 4.7859547859547344,
+        "width": 13.852813852813723,
+        "height": 10.389610389610247,
+        "time": 786.36,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 20635,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484834,
+        "y": 4.593554593554564,
+        "width": 13.852813852813808,
+        "height": 10.774410774410722,
+        "time": 825.4,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 21836,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935058,
+        "y": 4.785954785954752,
+        "width": 13.41991341991339,
+        "height": 10.389610389610334,
+        "time": 873.44,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 22940,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709918,
+        "y": 4.97835497835495,
+        "width": 13.636363636363551,
+        "height": 10.00481000480992,
+        "time": 917.6,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 23960,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484814,
+        "y": 4.785954785954742,
+        "width": 13.528138528138447,
+        "height": 10.389610389610278,
+        "time": 958.4,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 26460,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.785954785954786,
+        "width": 22.51082251082251,
+        "height": 10.197210197210197,
+        "time": 1058.4,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      },
+      {
+        "frame": 27686,
+        "enabled": false,
+        "rotation": 0,
+        "x": 10.064935064935064,
+        "y": 4.978354978354979,
+        "width": 22.186147186147185,
+        "height": 10.004810004810004,
+        "time": 1107.44,
+        "labels": "Visual-Only",
+        "description": "10 of the last 11 points now, Trevor. And he's just hardly made an error, has he? No. Nothing for Vitidsarn to feed off at all."
+      }
+    ]
+  },
+  {
+    "start": "00:18:41,480",
+    "end": "00:18:53,920",
+    "text": "And I think there's signs already, and we're barely past the mid-game interval of game number 1, that this man, Vitidsarn, is wondering, how am I going to win my points?",
+    "bbox": [
+      {
+        "frame": 28212,
+        "enabled": false,
+        "rotation": 0,
+        "x": 44.15584415584409,
+        "y": 1.8999518999518294,
+        "width": 44.372294372293915,
+        "height": 98.10004810004709,
+        "time": 1128.48,
+        "labels": "Visual-Only",
+        "description": "And I think there's signs already, and we're barely past the mid-game interval of game number 1, that this man, Vitidsarn, is wondering, how am I going to win my points?"
+      }
+    ]
+  },
+  {
+    "start": "00:18:57,000",
+    "end": "00:19:08,739",
+    "text": "Now that's a good start. Yeah, that's one way. Problem is, the damage may have already been done. Not too many come from this far back against Axelsen.",
+    "bbox": [
+      {
+        "frame": 28380,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.55411255411253,
+        "y": 31.337181337181306,
+        "width": 8.116883116883109,
+        "height": 19.81721981721985,
+        "time": 1135.2,
+        "labels": "Visual-Only",
+        "description": "Now that's a good start. Yeah, that's one way."
+      },
+      {
+        "frame": 28569,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709958,
+        "y": 4.593554593554593,
+        "width": 22.402597402597404,
+        "height": 10.38961038961039,
+        "time": 1142.76,
+        "labels": "Knowledge-Only",
+        "description": "Problem is, the damage may have already been done. Not too many come from this far back against Axelsen."
+      }
+    ]
+  },
+  {
+    "start": "00:19:43,400",
+    "end": "00:19:48,320",
+    "text": "Long again. He is asking. So we are going to go to the technology.",
+    "bbox": [
+      {
+        "frame": 29500,
+        "enabled": false,
+        "rotation": 0,
+        "x": 38.85281385281377,
+        "y": 25.372775372775365,
+        "width": 9.199134199134178,
+        "height": 22.703222703222657,
+        "time": 1180,
+        "labels": "Visual-Only",
+        "description": "Long again."
+      },
+      {
+        "frame": 29622,
+        "enabled": false,
+        "rotation": 0,
+        "x": 32.467532467532486,
+        "y": 10.55796055796053,
+        "width": 31.92640692640691,
+        "height": 89.08128908128894,
+        "time": 1184.88,
+        "labels": "Visual-Only",
+        "description": "He is asking."
+      }
+    ]
+  },
+  {
+    "start": "00:20:01,600",
+    "end": "00:20:09,959",
+    "text": "I think this is possibly as much a tactical break. I think you might be, might be correct.",
+    "bbox": [
+      {
+        "frame": 30048,
+        "enabled": false,
+        "rotation": 0,
+        "x": 25.432900432900347,
+        "y": 6.132756132756106,
+        "width": 37.87878787878768,
+        "height": 93.86724386724339,
+        "time": 1201.92,
+        "labels": "Visual-Only",
+        "description": "I think this is possibly as much a tactical break. I think you might be, might be correct."
+      }
+    ]
+  },
+  {
+    "start": "00:20:16,520",
+    "end": "00:20:26,879",
+    "text": "See, clearly out. Yeah, you knew what a long kill, didn't it? Gosh, I didn't realize it was that close.",
+    "bbox": [
+      {
+        "frame": 30416,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.10389610389601,
+        "y": 42.68879268879243,
+        "width": 8.33333333333317,
+        "height": 21.35642135642111,
+        "time": 1216.64,
+        "labels": "Visual-Only",
+        "description": "See, clearly out. Yeah, you knew what a long kill, didn't it? Gosh, I didn't realize it was that close."
+      }
+    ]
+  },
+  {
+    "start": "00:20:27,600",
+    "end": "00:20:42,140",
+    "text": "Denmark so far have just one silver medal in these games. Here is 2024. One reason why they're kings here: see if they can get a gold. And if it keeps playing like that, there's every chance.",
+    "bbox": [
+      {
+        "frame": 30935,
+        "enabled": false,
+        "rotation": 0,
+        "x": 45.887445887445764,
+        "y": 38.84078884078879,
+        "width": 10.389610389610354,
+        "height": 39.249639249639124,
+        "time": 1237.4,
+        "labels": "Visual-Only",
+        "description": "One reason why they're kings here: see if they can get a gold. And if it keeps playing like that, there's every chance."
+      }
+    ]
+  },
+  {
+    "start": "00:20:46,640",
+    "end": "00:20:57,180",
+    "text": "Yeah, that's the athletes in the stands. Very good to see Danish teammates, fellow Olympians, down to support Viktor Axelsen.",
+    "bbox": [
+      {
+        "frame": 31132,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.21645021645021645,
+        "y": 0.5531505531505532,
+        "width": 99.67532467532469,
+        "height": 99.27849927849928,
+        "time": 1245.28,
+        "labels": "Visual-Only",
+        "description": "Yeah, that's the athletes in the stands. Very good to see Danish teammates, fellow Olympians, down to support Viktor Axelsen."
+      }
+    ]
+  },
+  {
+    "start": "00:21:19,499",
+    "end": "00:21:19,560",
+    "text": "Nice!",
+    "bbox": [
+      {
+        "frame": 31964,
+        "enabled": false,
+        "rotation": 0,
+        "x": 38.96103896103896,
+        "y": 25.56517556517556,
+        "width": 10.281385281385282,
+        "height": 25.396825396825403,
+        "time": 1278.56,
+        "labels": "Visual-Only",
+        "description": "Nice!"
+      }
+    ]
+  },
+  {
+    "start": "00:21:24,719",
+    "end": "00:21:30,039",
+    "text": "Could have gone either side. He had Axelsen exactly where he wanted him in that rally, at least at the conclusion of it.",
+    "bbox": [
+      {
+        "frame": 31964,
+        "enabled": false,
+        "rotation": 0,
+        "x": 38.96103896103887,
+        "y": 25.75757575757561,
+        "width": 10.281385281385132,
+        "height": 25.39682539682502,
+        "time": 1278.56,
+        "labels": "Visual-Only",
+        "description": "<(Vitidsarn)> Could have gone either side. <He> had Axelsen exactly where <he> wanted him in that rally, at least at the conclusion of it."
+      },
+      {
+        "frame": 31964,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.44155844155834,
+        "y": 54.040404040403885,
+        "width": 11.688311688311627,
+        "height": 27.320827320827345,
+        "time": 1278.56,
+        "labels": "Visual-Only",
+        "description": "(Vitidsarn) Could have gone either side. He had <Axelsen> exactly where he wanted <him> in that rally, at least at the conclusion of it."
+      }
+    ]
+  },
+  {
+    "start": "00:21:33,000",
+    "end": "00:21:38,780",
+    "text": "Problem for the Thai is that those kind of points have been few and far between so far.",
+    "bbox": [
+      {
+        "frame": 32430,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709958,
+        "y": 4.785954785954786,
+        "width": 13.528138528138529,
+        "height": 10.004810004810006,
+        "time": 1297.2,
+        "labels": "Visual-Only",
+        "description": "Problem for the Thai is that those kind of points have been few and far between so far."
+      }
+    ]
+  },
+  {
+    "start": "00:21:52,490",
+    "end": "00:22:03,770",
+    "text": "Well, no doubt the Danish fans are drowning out the Thai fans at the moment, chanting his name. He's exactly the kind of player that feeds off that kind of thing."
+  },
+  {
+    "start": "00:22:12,710",
+    "end": "00:22:33,589",
+    "text": "Oh, that is just so good for a, for a big man. Gill, he's got an exquisite touch, hasn't he? He, it's just unbelievable. But look at the exchange: 1, 2, 3, 4. and it was only the fourth one that was a little loose. Wonderful Badminton.",
+    "bbox": [
+      {
+        "frame": 33323,
+        "enabled": false,
+        "rotation": 0,
+        "x": 44.58874458874459,
+        "y": 33.83838383838367,
+        "width": 7.359307359307272,
+        "height": 35.786435786435625,
+        "time": 1332.92,
+        "labels": "Visual-Only",
+        "description": "Oh, that is just so good for a, for a big man. Gill, he's got an exquisite touch, hasn't he? He, it's just unbelievable."
+      },
+      {
+        "frame": 33554,
+        "enabled": false,
+        "rotation": 0,
+        "x": 59.3073593073593,
+        "y": 27.296777296777297,
+        "width": 27.056277056277068,
+        "height": 35.20923520923521,
+        "time": 1342.16,
+        "labels": "Visual-Only",
+        "description": "But look at the exchange: <1>, 2, 3, 4. and it was only the fourth one that was a little loose. Wonderful Badminton."
+      },
+      {
+        "frame": 33574,
+        "enabled": false,
+        "rotation": 0,
+        "x": 20.562770562770552,
+        "y": 34.80038480038466,
+        "width": 24.45887445887437,
+        "height": 31.16883116883094,
+        "time": 1342.96,
+        "labels": "Visual-Only",
+        "description": "But look at the exchange: 1, <2>, 3, 4. and it was only the fourth one that was a little loose. Wonderful Badminton."
+      },
+      {
+        "frame": 33597,
+        "enabled": false,
+        "rotation": 0,
+        "x": 52.7056277056277,
+        "y": 30.952380952380953,
+        "width": 29.32900432900433,
+        "height": 31.938431938431933,
+        "time": 1343.88,
+        "labels": "Visual-Only",
+        "description": "But look at the exchange: 1, 2, <3>, 4. and it was only the fourth one that was a little loose. Wonderful Badminton."
+      },
+      {
+        "frame": 33614,
+        "enabled": false,
+        "rotation": 0,
+        "x": 23.91774891774892,
+        "y": 32.299182299182235,
+        "width": 25.75757575757572,
+        "height": 30.976430976430912,
+        "time": 1344.56,
+        "labels": "Visual-Only",
+        "description": "But look at the exchange: 1, 2, 3, <4>. and it was only <the fourth one> that was a little loose. Wonderful Badminton."
+      }
+    ]
+  },
+  {
+    "start": "00:22:40,280",
+    "end": "00:22:45,149",
+    "text": "Ho-ho! Absolutely beautiful!",
+    "bbox": [
+      {
+        "frame": 33990,
+        "enabled": false,
+        "rotation": 0,
+        "x": 28.89610389610376,
+        "y": 41.91919191919186,
+        "width": 10.930735930735873,
+        "height": 40.01924001923977,
+        "time": 1359.6,
+        "labels": "Visual-Only",
+        "description": "Ho-ho! Absolutely beautiful!"
+      }
+    ]
+  },
+  {
+    "start": "00:22:49,790",
+    "end": "00:23:19,529",
+    "text": "And he's making this gold medal match, so far, look very straightforward. Says he's got the absolute perfect training facilities in Dubai, every aspect, medical and the courts, coaching.",
+    "bbox": [
+      {
+        "frame": 34267,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.77056277056276,
+        "y": 0.1683501683501428,
+        "width": 27.922077922077758,
+        "height": 99.83164983164937,
+        "time": 1370.68,
+        "labels": "Both",
+        "description": "And he's making this gold medal match, so far, look very straightforward. Says he's got the absolute perfect training facilities in Dubai, every aspect, medical and the courts, coaching."
+      }
+    ]
+  },
+  {
+    "start": "00:23:19,529",
+    "end": "00:23:38,990",
+    "text": "That's super shot! But he can't capitalize. Such is the court coverage of Viktor Axelsen, even when he's in trouble. It must look at times when you're playing Axelsen, you look up and, like, he's covering the whole of the court. it's 2 or 3 strides to get from one side to the other.",
+    "bbox": [
+      {
+        "frame": 34945,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.316017316017316,
+        "y": 19.985569985569956,
+        "width": 5.086580086580082,
+        "height": 24.6272246272246,
+        "time": 1397.8,
+        "labels": "Visual-Only",
+        "description": "That's super shot!"
+      },
+      {
+        "frame": 35020,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.77056277056271,
+        "y": 33.06878306878307,
+        "width": 12.770562770562755,
+        "height": 17.508417508417494,
+        "time": 1400.8,
+        "labels": "Visual-Only",
+        "description": "But he can't capitalize."
+      },
+      {
+        "frame": 34965,
+        "enabled": false,
+        "rotation": 0,
+        "x": 43.290043290043215,
+        "y": 59.427609427609184,
+        "width": 24.99999999999988,
+        "height": 19.43241943241932,
+        "time": 1398.6,
+        "labels": "Visual-Only",
+        "description": "Such is the court coverage of Viktor Axelsen, even when he's in trouble."
+      },
+      {
+        "frame": 35275,
+        "enabled": false,
+        "rotation": 0,
+        "x": 68.29004329004327,
+        "y": 33.64598364598364,
+        "width": 10.497835497835505,
+        "height": 21.93362193362194,
+        "time": 1411,
+        "labels": "Visual-Only",
+        "description": "It must look at times when you're playing <Axelsen>, you look up and, like, <he>'s covering the whole of the court. it's 2 or 3 strides to get from one side to the other."
+      }
+    ]
+  },
+  {
+    "start": "00:23:39,830",
+    "end": "00:24:00,230",
+    "text": "Look at this! And for a big man to dive and recover and then get the next fast shot as well, Remarkable agility! but you've got to give credit where credit's due, because he's worked with a gymnastics coach. He's worked very hard on his agility, but my goodness, it's paid dividends!",
+    "bbox": [
+      {
+        "frame": 35497,
+        "enabled": false,
+        "rotation": 0,
+        "x": 22.619047619047556,
+        "y": 31.914381914381735,
+        "width": 65.36796536796484,
+        "height": 64.83886483886441,
+        "time": 1419.88,
+        "labels": "Both",
+        "description": "Look at this! And for a big man to dive and recover and then get the next fast shot as well, Remarkable agility! but you've got to give credit where credit's due, because he's worked with a gymnastics coach. He's worked very hard on his agility, but my goodness, it's paid dividends!"
+      }
+    ]
+  },
+  {
+    "start": "00:24:01,310",
+    "end": "00:24:12,640",
+    "text": "Well, he works hard at everything he does, doesn't he? Yes! I mean, he taught himself Mandarin, which was a very shrewd move for all kinds of reasons. We love him in China.",
+    "bbox": [
+      {
+        "frame": 36171,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.00865800865798,
+        "y": 20.562770562770467,
+        "width": 26.948051948051777,
+        "height": 79.43722943722912,
+        "time": 1446.84,
+        "labels": "Knowledge-Only",
+        "description": "Well, he works hard at everything he does, doesn't he? Yes! I mean, he taught himself Mandarin, which was a very shrewd move for all kinds of reasons. We love him in China."
+      }
+    ]
+  },
+  {
+    "start": "00:24:31,410",
+    "end": "00:24:32,800",
+    "text": "Overdone it. Oh, he's taken it!",
+    "bbox": [
+      {
+        "frame": 36750,
+        "enabled": false,
+        "rotation": 0,
+        "x": 31.926406926406926,
+        "y": 48.26839826839827,
+        "width": 7.142857142857147,
+        "height": 26.166426166426167,
+        "time": 1470,
+        "labels": "Visual-Only",
+        "description": "Overdone it."
+      },
+      {
+        "frame": 36775,
+        "enabled": false,
+        "rotation": 0,
+        "x": 50.541125541125396,
+        "y": 42.49639249639246,
+        "width": 16.883116883116774,
+        "height": 13.85281385281375,
+        "time": 1471,
+        "labels": "Visual-Only",
+        "description": "Oh, he's taken it!"
+      }
+    ]
+  },
+  {
+    "start": "00:24:47,600",
+    "end": "00:24:51,480",
+    "text": "That's a sign of confidence, that reverse slice backhand from Axelsen.",
+    "bbox": [
+      {
+        "frame": 37159,
+        "enabled": false,
+        "rotation": 0,
+        "x": 34.6320346320345,
+        "y": 50.96200096200085,
+        "width": 9.415584415584313,
+        "height": 33.477633477633276,
+        "time": 1486.36,
+        "labels": "Visual-Only",
+        "description": "That's a sign of confidence, that reverse slice backhand from Axelsen."
+      }
+    ]
+  },
+  {
+    "start": "00:25:03,480",
+    "end": "00:25:04,840",
+    "text": "Superb exchange this.",
+    "bbox": [
+      {
+        "frame": 37439,
+        "enabled": false,
+        "rotation": 0,
+        "x": 35.71428571428571,
+        "y": 38.26358826358827,
+        "width": 15.36796536796537,
+        "height": 12.890812890812889,
+        "time": 1497.56,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37461,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.00865800865799,
+        "y": 51.34680134680134,
+        "width": 7.575757575757566,
+        "height": 27.705627705627666,
+        "time": 1498.44,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37494,
+        "enabled": false,
+        "rotation": 0,
+        "x": 52.81385281385281,
+        "y": 26.334776334776333,
+        "width": 5.73593073593073,
+        "height": 21.356421356421357,
+        "time": 1499.76,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37521,
+        "enabled": false,
+        "rotation": 0,
+        "x": 33.33333333333333,
+        "y": 30.56758056758057,
+        "width": 10.173160173160174,
+        "height": 50.98605098605098,
+        "time": 1500.84,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37532,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.337662337662294,
+        "y": 38.071188071188075,
+        "width": 15.800865800865783,
+        "height": 12.506012506012464,
+        "time": 1501.28,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37560,
+        "enabled": false,
+        "rotation": 0,
+        "x": 44.4805194805194,
+        "y": 54.232804232804064,
+        "width": 19.696969696969578,
+        "height": 21.9336219336218,
+        "time": 1502.4,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      },
+      {
+        "frame": 37590,
+        "enabled": false,
+        "rotation": 0,
+        "x": 53.46320346320338,
+        "y": 19.60076960076956,
+        "width": 5.735930735930735,
+        "height": 28.28282828282828,
+        "time": 1503.6,
+        "labels": "Visual-Only",
+        "description": "Superb exchange this."
+      }
+    ]
+  },
+  {
+    "start": "00:25:04,890",
+    "end": "00:25:29,469",
+    "text": "That's gone wide. It's almost a surprise when he makes a, an unforced error like that. I wonder if that's going to be a tactic from the world champion Vitidsarn, trying to wear down his opponent. I'm not sure that would work anyway. I think Axelsen's one of the fittest players on the World Tour. Yeah, I reckon that's correct.",
+    "bbox": [
+      {
+        "frame": 37617,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.77056277056277,
+        "y": 50,
+        "width": 8.87445887445887,
+        "height": 35.4016354016354,
+        "time": 1504.68,
+        "labels": "Visual-Only",
+        "description": "That's gone wide. It's almost a surprise when he makes a, an unforced error like that."
+      },
+      {
+        "frame": 37827,
+        "enabled": false,
+        "rotation": 0,
+        "x": 30.84415584415554,
+        "y": 3.4391534391533742,
+        "width": 41.88311688311656,
+        "height": 96.39249639249566,
+        "time": 1513.08,
+        "labels": "Visual-Only",
+        "description": "I wonder if that's going to be a tactic from <the world champion Vitidsarn>, trying to wear down his opponent."
+      },
+      {
+        "frame": 38085,
+        "enabled": false,
+        "rotation": 0,
+        "x": 12.554112554112518,
+        "y": 23.641173641173644,
+        "width": 34.740259740259646,
+        "height": 76.35882635882619,
+        "time": 1523.4,
+        "labels": "Knowledge-Only",
+        "description": "I'm not sure that would work anyway. I think Axelsen's one of the fittest players on the World Tour. Yeah, I reckon that's correct."
+      }
+    ]
+  },
+  {
+    "start": "00:25:34,200",
+    "end": "00:25:43,720",
+    "text": "This was the previous rally. Amazing agility from this man, Axelsen.",
+    "bbox": [
+      {
+        "frame": 38357,
+        "enabled": false,
+        "rotation": 0,
+        "x": 42.74891774891775,
+        "y": 61.73641173641173,
+        "width": 29.329004329004327,
+        "height": 34.43963443963444,
+        "time": 1534.28,
+        "labels": "Visual-Only",
+        "description": "This was the previous rally. Amazing agility from this man, Axelsen."
+      }
+    ]
+  },
+  {
+    "start": "00:26:09,400",
+    "end": "00:26:09,930",
+    "text": "Nice!",
+    "bbox": [
+      {
+        "frame": 39199,
+        "enabled": false,
+        "rotation": 0,
+        "x": 56.27705627705628,
+        "y": 35.95478595478594,
+        "width": 6.49350649350642,
+        "height": 18.662818662818648,
+        "time": 1567.96,
+        "labels": "Visual-Only",
+        "description": "Nice!"
+      }
+    ]
+  },
+  {
+    "start": "00:26:11,590",
+    "end": "00:26:32,730",
+    "text": "Well, even Axelsen, with his legendary pickup abilities, can deal with a little shot like that. He's had moments, as Vitidsarn, in this game. there's not enough of them from his point of view.",
+    "bbox": [
+      {
+        "frame": 39419,
+        "enabled": false,
+        "rotation": 0,
+        "x": 0.21645021644987653,
+        "y": 14.405964405963584,
+        "width": 66.01731601731487,
+        "height": 84.6560846560825,
+        "time": 1576.76,
+        "labels": "Visual-Only",
+        "description": "Well, even Axelsen, with his legendary pickup abilities, can deal with a little shot like that."
+      },
+      {
+        "frame": 39720,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 13.744588744588745,
+        "height": 10.582010582010582,
+        "time": 1588.8,
+        "labels": "Visual-Only",
+        "description": "He's had moments, as Vitidsarn, in this game. there's not enough of them from his point of view."
+      }
+    ]
+  },
+  {
+    "start": "00:26:45,640",
+    "end": "00:26:55,479",
+    "text": "Nice angle. Don't play flat, Vitidsarn. don't play flat game.",
+    "bbox": [
+      {
+        "frame": 40110,
+        "enabled": false,
+        "rotation": 0,
+        "x": 55.1948051948052,
+        "y": 41.5343915343915,
+        "width": 9.307359307359295,
+        "height": 37.51803751803745,
+        "time": 1604.4,
+        "labels": "Visual-Only",
+        "description": "Nice angle."
+      },
+      {
+        "frame": 40219,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.22943722943722,
+        "y": 36.72438672438671,
+        "width": 10.606060606060604,
+        "height": 15.969215969215975,
+        "time": 1608.76,
+        "labels": "Visual-Only",
+        "description": "Don't play flat, Vitidsarn. don't play flat game."
+      }
+    ]
+  },
+  {
+    "start": "00:26:58,600",
+    "end": "00:27:03,760",
+    "text": "That's Viktor's father on the left there, Henrik.",
+    "bbox": [
+      {
+        "frame": 40466,
+        "enabled": false,
+        "rotation": 0,
+        "x": 5.952380952380944,
+        "y": 30.759980759980753,
+        "width": 29.437229437229355,
+        "height": 69.24001924001905,
+        "time": 1618.64,
+        "labels": "Both",
+        "description": "That's Viktor's father on the left there, Henrik."
+      }
+    ]
+  },
+  {
+    "start": "00:27:19,000",
+    "end": "00:27:20,139",
+    "text": "That's going wide.",
+    "bbox": [
+      {
+        "frame": 40955,
+        "enabled": false,
+        "rotation": 0,
+        "x": 54.54545454545454,
+        "y": 19.02356902356898,
+        "width": 5.3030303030302495,
+        "height": 29.2448292448292,
+        "time": 1638.2,
+        "labels": "Visual-Only",
+        "description": "That's going wide."
+      }
+    ]
+  },
+  {
+    "start": "00:27:20,500",
+    "end": "00:27:31,000",
+    "text": "So here are 11 game points for the world number 2 to take the opener in this gold medal match.",
+    "bbox": [
+      {
+        "frame": 41117,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.401154401154401,
+        "width": 21.1038961038961,
+        "height": 10.582010582010582,
+        "time": 1644.68,
+        "labels": "Visual-Only",
+        "description": "So here are 11 game points for the world number 2 to take the opener in this gold medal match."
+      }
+    ]
+  },
+  {
+    "start": "00:27:31,800",
+    "end": "00:27:33,140",
+    "text": "He wants to get on with it.",
+    "bbox": [
+      {
+        "frame": 41297,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.536796536796516,
+        "y": 46.3443963443963,
+        "width": 7.683982683982678,
+        "height": 31.168831168831172,
+        "time": 1651.88,
+        "labels": "Visual-Only",
+        "description": "He wants to get on with it."
+      }
+    ]
+  },
+  {
+    "start": "00:27:51,320",
+    "end": "00:27:55,859",
+    "text": "Challenge here from Axelsen. I said he's normally good with these. He's called in.",
+    "bbox": [
+      {
+        "frame": 41784,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.12121212121212,
+        "y": 41.34199134199126,
+        "width": 7.467532467532442,
+        "height": 33.28523328523323,
+        "time": 1671.36,
+        "labels": "Visual-Only",
+        "description": "Challenge here from Axelsen. I said he's normally good with these."
+      },
+      {
+        "frame": 41890,
+        "enabled": false,
+        "rotation": 0,
+        "x": 46.75324675324675,
+        "y": 2.8619528619528154,
+        "width": 23.268398268398123,
+        "height": 97.13804713804657,
+        "time": 1675.6,
+        "labels": "Visual-Only",
+        "description": "He's called in."
+      }
+    ]
+  },
+  {
+    "start": "00:28:00,780",
+    "end": "00:28:03,459",
+    "text": "Yes, he thinks he might as well have a look at this stage of the game.",
+    "bbox": [
+      {
+        "frame": 42030,
+        "enabled": false,
+        "rotation": 0,
+        "x": 19.480519480519447,
+        "y": 17.09956709956705,
+        "width": 51.94805194805184,
+        "height": 82.90043290043246,
+        "time": 1681.2,
+        "labels": "Visual-Only",
+        "description": "Yes, he thinks he might as well have a look at this stage of the game."
+      }
+    ]
+  },
+  {
+    "start": "00:28:04,020",
+    "end": "00:28:18,359",
+    "text": "Yeah. 20,10, so not a lot to lose, really. And it was a good call.",
+    "bbox": [
+      {
+        "frame": 41794,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.978354978354979,
+        "width": 23.809523809523807,
+        "height": 10.197210197210195,
+        "time": 1671.76,
+        "labels": "Visual-Only",
+        "description": "Yeah. 20,10, so not a lot to lose, really."
+      },
+      {
+        "frame": 42479,
+        "enabled": false,
+        "rotation": 0,
+        "x": 37.44588744588744,
+        "y": 44.2279942279941,
+        "width": 25.108225108225003,
+        "height": 53.48725348725327,
+        "time": 1699.16,
+        "labels": "Visual-Only",
+        "description": "And it was a good call."
+      }
+    ]
+  },
+  {
+    "start": "00:28:24,000",
+    "end": "00:28:25,400",
+    "text": "10 more of those.",
+    "bbox": [
+      {
+        "frame": 42720,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.848484848484848,
+        "y": 4.593554593554593,
+        "width": 13.636363636363633,
+        "height": 10.38961038961039,
+        "time": 1708.8,
+        "labels": "Visual-Only",
+        "description": "10 more of those."
+      }
+    ]
+  },
+  {
+    "start": "00:28:41,600",
+    "end": "00:28:49,839",
+    "text": "Well, apologizes for the net cord. We mentioned that Axelsen has plenty of outside interest, but that was strictly business.",
+    "bbox": [
+      {
+        "frame": 43026,
+        "enabled": false,
+        "rotation": 0,
+        "x": 58.54978354978353,
+        "y": 44.03559403559397,
+        "width": 7.359307359307326,
+        "height": 29.244829244829212,
+        "time": 1721.04,
+        "labels": "Visual-Only",
+        "description": "Well, <apologizes> for the net cord. We mentioned that Axelsen has plenty of outside interest, but that was strictly business."
+      },
+      {
+        "frame": 42988,
+        "enabled": false,
+        "rotation": 0,
+        "x": 53.89610389610381,
+        "y": 44.61279461279445,
+        "width": 18.181818181818027,
+        "height": 42.52044252044221,
+        "time": 1719.52,
+        "labels": "Both",
+        "description": "Well, apologizes for <the net cord>. We mentioned that Axelsen has plenty of outside interest, but <that was strictly business>."
+      }
+    ]
+  },
+  {
+    "start": "00:28:49,960",
+    "end": "00:29:01,179",
+    "text": "21-11. It only took him 24 minutes, and he's halfway to retaining his Olympic title. He leads. One game to go.",
+    "bbox": [
+      {
+        "frame": 43166,
+        "enabled": false,
+        "rotation": 0,
+        "x": 9.956709956709958,
+        "y": 4.785954785954786,
+        "width": 13.528138528138529,
+        "height": 10.197210197210197,
+        "time": 1726.64,
+        "labels": "Visual-Only",
+        "description": "21-11. It only took him 24 minutes, and he's halfway to retaining his Olympic title. He leads. One game to go."
+      }
+    ]
+  }
+]
